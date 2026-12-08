@@ -1,0 +1,28 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+# Local scratch space for registry work
+scratch/
+notes.local.md
+
+# Python and Node caches (this repository has no runtime dependencies)
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
